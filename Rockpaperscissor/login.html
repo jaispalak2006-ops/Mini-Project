@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Lucida Sans', sans-serif;
+        }
+
+        #back {
+            background-color: brown;
+            color: burlywood;
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #login {
+            background-color: lightgoldenrodyellow;
+            color: brown;
+            width: 350px;
+            padding: 25px;
+            border: 3px solid orange;
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            text-align: center;
+            margin: 0 0 10px;
+        }
+
+        .in {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .in input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid brown;
+            border-radius: 5px;
+            outline: none;
+        }
+
+        .in input:focus {
+            border: 2px solid orange;
+        }
+
+        button {
+            background-color: brown;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: darkred;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="back">
+
+        <div id="login">
+
+            <h2>Login Form</h2>
+
+            <div class="in">
+                <label>Name</label>
+                <input type="text" placeholder="Full Name">
+            </div>
+
+            <div class="in">
+                <label>Username</label>
+                <input type="text" placeholder="Enter Username">
+            </div>
+
+            <div class="in">
+                <label>Password</label>
+                <input type="password" placeholder="Enter Password">
+            </div>
+
+            <div class="in">
+                <label>DOB</label>
+                <input type="date">
+            </div>
+
+            <div class="in">
+                <label>Email</label>
+                <input type="email" placeholder="Enter Email">
+            </div>
+
+            <button type="submit">Login</button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -11,9 +11,20 @@
     align-items: center;
     justify-content: center;
 }
+#navbar{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
 .btn-solid.btn-solid.btn-styled.theme-warning{
     border-radius: 10px;
     padding: 10px;
+}
+#secbtn{
+    height: 15px;
+    padding: none;
+    background-color: lightgoldenrodyellow;
+    margin-top: 10px;
 }
 #rules{
     background-color: brown;
@@ -28,5 +39,9 @@
     width: 100%;
     padding: 50px 30px;
     text-align: center;
-    height: 600px;
+    height: 580px;
+}
+#resetbtn{
+    border-radius: 10px;
+    padding: 8x;
 }
